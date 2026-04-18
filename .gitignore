@@ -1,0 +1,50 @@
+# Vendor / external package directory
+/EVT/
+
+# CMake / build system artifacts
+build/
+build_*/
+cmake-build-*/
+/CMakeCache.txt
+/CMakeFiles/
+/cmake_install.cmake
+/compile_commands.json
+/Makefile
+
+# Firmware outputs
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.lss
+*.srec
+*.sym
+*.dump
+*.dmp
+
+# Compiler / linker intermediates
+*.o
+*.obj
+*.a
+*.d
+*.su
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+.cache/
+
+# IDE / editor local settings
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+*~
+.clangd
+
+# OS artifacts
+.DS_Store
+Thumbs.db
